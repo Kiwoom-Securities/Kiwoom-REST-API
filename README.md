@@ -4,6 +4,7 @@
 [![License](https://img.shields.io/github/license/Kiwoom-Securities/Kiwoom-REST-API)](LICENSE.md)
 [![Python](https://img.shields.io/badge/python-3.13%2B-blue)](https://www.python.org/downloads/)
 [![Release](https://img.shields.io/github/v/release/Kiwoom-Securities/Kiwoom-REST-API)](https://github.com/Kiwoom-Securities/Kiwoom-REST-API/releases)
+[![Kiwoom-Securities/Kiwoom-REST-API MCP server](https://glama.ai/mcp/servers/Kiwoom-Securities/Kiwoom-REST-API/badges/score.svg)](https://glama.ai/mcp/servers/Kiwoom-Securities/Kiwoom-REST-API)
 
 국내·미국 주식 337개 API를 Python, CLI, AI 에이전트(MCP)로 바로 쓰는 키움증권 공식 저장소입니다.
 
