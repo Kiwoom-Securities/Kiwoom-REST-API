@@ -83,6 +83,14 @@ print(res.body["stk_nm"], res.body["cur_prc"])
 
 CLI 소스(`kiwoom_cli/`)는 이 공개 저장소에 포함되지 않습니다. CLI가 필요하면 PyPI 패키지 `kwcli`를 별도로 설치하며, 설치 후 명령은 `kiwoomcli`입니다. Postman Collection에는 OAuth 2, 국내 HTTP 183, 미국 HTTP 121개가 포함되고, WebSocket API 31개는 Python 예제로 제공합니다.
 
+## 문의 안내
+
+| 이런 내용이라면 | 여기로 |
+| --- | --- |
+| API 사용법·TR 명세·주문/잔고 기준·앱키·IP 등 이용 문의 | [키움 REST API Q&A 게시판](https://openapi.kiwoom.com/board/Board0201View) |
+| SDK·CLI·MCP·예제 코드 버그 | [GitHub Issues](https://github.com/Kiwoom-Securities/Kiwoom-REST-API/issues/new/choose) |
+| 키움 API로 만든 프로젝트 소개 | [Discussions · Show and tell](https://github.com/Kiwoom-Securities/Kiwoom-REST-API/discussions/categories/show-and-tell) |
+
 ---
 
 ## 라이선스
